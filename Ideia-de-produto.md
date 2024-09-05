@@ -1,1 +1,0 @@
-![](https://github.com/VitorOnoue/lab_eng_software/blob/main/ideia%20de%20produto.PNG)
