@@ -1,6 +1,8 @@
-### Diagrama de classes
+### Diagrama de Classes
 
 ![](https://github.com/VitorOnoue/lab_eng_software/blob/main/classes.png)
+
+---
 
 ### Cenários de Negócio - Diagrama de casos de uso
 ![](https://github.com/VitorOnoue/lab_eng_software/blob/main/usecase.png)
