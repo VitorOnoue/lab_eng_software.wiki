@@ -1,5 +1,1 @@
-Epics, features e user stories
-
-Planejamento das sprints
-
-Miro: https://miro.com/app/board/uXjVKnKb16w=/?share_link_id=911645358241
+Trello: https://trello.com/invite/b/67168eb32b051002127a4771/ATTI7d26d1217a29f597cb8998a71c50aaccC1BAE4C1/projeto
