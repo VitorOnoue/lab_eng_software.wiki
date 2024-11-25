@@ -7,17 +7,17 @@
 ---
 
 ### Cenários de Negócio - Diagrama de casos de uso
-![](https://github.com/VitorOnoue/lab_eng_software/blob/main/wiki_imgs/caso de uso.jpg)
+![](https://github.com/VitorOnoue/lab_eng_software/blob/main/wiki_imgs/caso_de_uso.jpg)
 
 ---
 
 ### Visão Lógica - Diagrama de Estados
-![](https://github.com/VitorOnoue/lab_eng_software/blob/main/wiki_imgs/estado.png)
+![](https://github.com/VitorOnoue/lab_eng_software/blob/main/wiki_imgs/estado.jpg)
 
 ---
 
 ### Visão de Processos - Diagrama de Sequência
-![](https://github.com/VitorOnoue/lab_eng_software/blob/main/wiki_imgs/sequencia.png)
+![](https://github.com/VitorOnoue/lab_eng_software/blob/main/wiki_imgs/sequencia.jpg)
 
 ---
 
