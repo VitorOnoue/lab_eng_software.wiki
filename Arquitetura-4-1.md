@@ -1,5 +1,3 @@
-# Diagramas ainda desatualizados
-
 ### Diagrama de Classes
 
 ![](https://github.com/VitorOnoue/lab_eng_software/blob/main/wiki_imgs/classe.jpg)
